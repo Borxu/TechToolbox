@@ -8,6 +8,7 @@ Planned folders:
 - `02-definition/`
 - `03-ideation/`
 - `04-design/`
-- `05-prototype-and-testing/`
-- `06-build/`
-- `07-launch-and-reflect/`
+- `05-prototype/`
+- `06-testing/`
+- `07-build/`
+- `08-launch-and-reflect/`

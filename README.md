@@ -18,9 +18,10 @@ It is also a case study in **designing and building with AI**. Every stage recor
 | 2. Definition (MVP scope) | Done |
 | 3. Ideation (sitemap, user flows) | In progress |
 | 4. Design (wireframes, look and feel) | Not started |
-| 5. Prototype and testing | Not started |
-| 6. Build | Not started |
-| 7. Launch and reflect | Not started |
+| 5. Prototype | Not started |
+| 6. Testing | Not started |
+| 7. Build | Not started |
+| 8. Launch and reflect | Not started |
 
 Version 1 covers the **student and professor** experience. The Cage Monitor and Admin experience comes later.
 
