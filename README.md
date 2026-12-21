@@ -1,6 +1,6 @@
-# Equipment Cage
+# TechToolbox
 
-A booking and inventory app for the York University Department of Design's equipment cage, where students and professors borrow cameras, lighting, audio gear and other equipment.
+TechToolbox is an inventory app for the York University Department of Design's equipment cage, where students and professors borrow cameras, lighting, audio gear and other equipment.
 
 This is a **proof of concept**, designed and built independently with **dummy data only**. It is not an official York University product. Department approval, York sign-in and real data would only follow if the department chose to adopt it.
 
