@@ -1,0 +1,116 @@
+import { Meta, Unstyled } from '@storybook/addon-docs/blocks';
+import { StatusBadge } from '../components/Badges';
+import { Button } from '../components/Button';
+import { TopBar } from '../components/TopBar';
+import { ColourTable, Decision, Palette, Schools } from './blocks';
+
+<Meta title="Foundations/Colour" />
+
+# Colour
+
+Most of the app is white, with dark text. Colour is saved for what matters: the brand, the main action, and the status of an item.
+
+## One school, one colour
+
+Another school can use TechToolbox by changing one colour, `brand-500`. The top bar, buttons, links and counts follow it. Red still means overdue or a problem, green means ready, and amber is something to know first.
+
+<Unstyled>
+  <Schools>
+    <TopBar title="TechToolbox" />
+    <div className="flex flex-col items-start gap-150 p-200">
+      <StatusBadge label="Overdue" tone="danger" />
+      <Button>Request</Button>
+    </div>
+  </Schools>
+  <Decision
+    title="Overdue has its own red"
+    date="Dec 27, 2026"
+    text="York's brand colour is red, and so is Overdue. At York they are the same red, because the app follows York's branding guidelines. They are still two separate colours, brand-500 and red-500, so that when another school changes its brand colour, Overdue stays red."
+  />
+</Unstyled>
+
+## Palette
+
+These are the only colours in the app. Every token below points to one of them.
+
+<Unstyled>
+  <Palette
+    colours={[
+      { name: 'brand-500', use: "The school's colour" },
+      { name: 'red-500', use: 'Overdue and problems' },
+      { name: 'green-600', use: 'Available and ready' },
+      { name: 'neutral-900', use: 'Main text and icons' },
+      { name: 'neutral-700', use: 'Secondary text' },
+      { name: 'neutral-600', use: 'Disabled text' },
+      { name: 'neutral-400', use: 'Every outline and line' },
+      { name: 'neutral-100', use: 'Disabled buttons' },
+      { name: 'neutral-0', use: 'Screens and cards' },
+      { name: 'red-100', use: 'Notes about a problem' },
+      { name: 'amber-100', use: 'Notes to read first' },
+      { name: 'green-100', use: 'Notes that say it is ready' },
+    ]}
+  />
+</Unstyled>
+
+## Tokens
+
+The first part of the name is where the colour goes: text, an icon, a border or a background.
+
+### Text and icons
+
+<Unstyled>
+  <ColourTable
+    tokens={[
+      { name: 'text', palette: 'neutral-900', use: 'Main text and icons' },
+      { name: 'text-subtle', palette: 'neutral-700', use: 'Descriptions, categories, and notes under buttons' },
+      { name: 'text-disabled', palette: 'neutral-600', use: 'Text on disabled buttons and actions' },
+      { name: 'text-inverse', palette: 'neutral-0', use: 'Text and icons on the brand colour' },
+      { name: 'text-brand', palette: 'brand-500', use: 'Links' },
+      { name: 'text-success', palette: 'green-600', use: 'Available and Ready. Only on white.' },
+      { name: 'text-danger', palette: 'red-500', use: 'Overdue, and the time left when it is less than 24 hours' },
+      { name: 'icon-subtle', palette: 'neutral-700', use: 'Chevrons, and the icons in fields' },
+    ]}
+  />
+</Unstyled>
+
+### Borders
+
+<Unstyled>
+  <ColourTable
+    tokens={[
+      { name: 'border-default', palette: 'neutral-400', use: 'Every outline and every dividing line' },
+      { name: 'border-checkbox', palette: 'neutral-900', use: 'An empty checkbox, in the same colour as its label' },
+      { name: 'border-success', palette: 'green-600', use: 'The Available and Ready badges' },
+      { name: 'border-danger', palette: 'red-500', use: 'The Overdue badge' },
+      { name: 'border-focus', palette: 'neutral-900', use: 'The outline for people who use a keyboard' },
+    ]}
+  />
+  <Decision
+    title="One light grey for every outline"
+    date="Dec 31, 2026"
+    text="Outlines that stand out would overshadow the content inside the cards. So every outline and line has the same light grey, with a contrast of 1.7. On the drop-down and the text box, that is below the 3 that the accessibility guidelines (WCAG) ask for. It is a conscious decision, made after comparing four greys on real screens."
+  />
+</Unstyled>
+
+### Backgrounds
+
+<Unstyled>
+  <ColourTable
+    tokens={[
+      { name: 'background', palette: 'neutral-0', use: 'Screens, cards and pop-ups' },
+      { name: 'background-brand', palette: 'brand-500', use: 'Top bar, main button, selected tab, checked checkbox' },
+      { name: 'background-disabled', palette: 'neutral-100', use: 'Disabled buttons' },
+      { name: 'background-success', palette: 'green-600', use: 'The check on Pickup complete and Loan extended' },
+      {
+        name: 'background-note-success',
+        palette: 'green-100',
+        use: 'Notes that say the borrower is ready for the next step',
+      },
+      { name: 'background-note-danger', palette: 'red-100', use: 'Notes about a problem or an overdue item' },
+      { name: 'background-note-warning', palette: 'amber-100', use: 'Notes about something to know first' },
+      { name: 'background-overlay', palette: 'black at 40%', use: 'The dark layer behind a pop-up' },
+    ]}
+  />
+</Unstyled>
+
+On a coloured note, text and icons use only `color-text` and `color-text-subtle`. Our red and green are too light to read there.

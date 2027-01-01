@@ -1,0 +1,22 @@
+import { Meta, Unstyled } from '@storybook/addon-docs/blocks';
+import { CornerTable } from './blocks';
+
+<Meta title="Foundations/Corners" />
+
+# Corners
+
+The larger the element, the rounder its corners. Like spacing, the number is a percentage of 8 px.
+
+<Unstyled>
+  <CornerTable
+    tokens={[
+      { name: '50', use: 'Checkboxes' },
+      { name: '75', use: 'Buttons, fields and the filter button' },
+      { name: '150', use: 'Cards, notes and item photos' },
+      { name: '300', use: 'The top of a pop-up' },
+      { name: 'full', use: 'Badges, counts and the handle of a pop-up' },
+    ]}
+  />
+</Unstyled>
+
+There are no shadows in the app. A light outline separates a card from the screen, and a dark layer separates a pop-up from what is behind it.

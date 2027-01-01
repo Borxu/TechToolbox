@@ -1,0 +1,30 @@
+import { Meta, Unstyled } from '@storybook/addon-docs/blocks';
+import { Decision } from './blocks';
+
+<Meta title="Foundations/Accessibility" />
+
+# Accessibility
+
+The app is for everyone in the department, so accessibility is part of each component and not a check at the end.
+
+## What every component does
+
+- **Works with a keyboard.** A dark outline, 2 px thick and 2 px away, shows where people are. It appears only when they use a keyboard.
+- **Has a name for screen readers**, also when it is only an icon. The bell says "Notifications, 2 new".
+- **Never uses colour alone.** Every status badge says its status in words.
+- **Keeps text readable.** Text has a contrast of at least 4.5 on its background.
+- **Respects people's settings.** Text grows with the size they choose, and movement stops when they ask for less of it.
+
+Every component here is also checked automatically. Open an example in its own view, and select the Accessibility panel to see the result.
+
+## Where we made an exception
+
+<Unstyled>
+  <Decision
+    title="The outline of the fields is light"
+    date="Dec 31, 2026"
+    text="The outline of the drop-down and the text box has a contrast of 1.7. The guidelines (WCAG) ask for 3. It is a conscious decision, so the outlines never overshadow the content. Each field also has a clear label above it, and a text or an arrow inside. The automatic check doesn't measure outlines, so it won't report this."
+  />
+</Unstyled>
+
+Text on a disabled button has a contrast of 4.4 on grey, just under 4.5. The guidelines don't set a minimum for disabled buttons, but people still need to read them.

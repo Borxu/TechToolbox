@@ -1,0 +1,67 @@
+import { Meta, Unstyled } from '@storybook/addon-docs/blocks';
+import { Decision, SpacingExample, SpacingTable } from './blocks';
+
+<Meta title="Foundations/Spacing" />
+
+# Spacing
+
+Every space in the app comes from one short scale, built on 8 px. It keeps the screens calm, and nobody has to guess a number.
+
+<Unstyled>
+  <SpacingExample />
+</Unstyled>
+
+Inside an item card, there are 12 px around the content and between the photo and the text. Between the name and the category, there are only 2 px, because they belong together.
+
+## The scale
+
+`space-100` is 8 px. The number in each name is a percentage of that, so `space-200` is 16 px.
+
+<Unstyled>
+  <SpacingTable
+    tokens={[
+      { name: '25', use: 'Between a title and the line under it' },
+      { name: '50', use: 'Between two stacked badges, and between an icon and its label in the tab bar' },
+      { name: '75', use: 'Between a field and its label, and above a badge on a card' },
+      { name: '100', use: 'Between a checkbox and its label, and between a disabled button and its reason' },
+      { name: '150', use: 'Inside cards, between cards in a list, and between two buttons' },
+      {
+        name: '200',
+        use: 'Screen edges, left and right of cards with an icon, and between the parts of a details page',
+      },
+      { name: '250', use: 'Left and right in the top bar' },
+      { name: '300', use: 'The height of a line with an icon' },
+      { name: '400', use: 'Right of Mark all as read, so it ends in line with the text in the cards' },
+      { name: '600', use: 'The green check on a confirmation' },
+    ]}
+  />
+</Unstyled>
+
+## Which one to use
+
+### Small: 2 to 8 px
+
+For things that belong together, such as a title and its text, or a checkbox and its label.
+
+### Medium: 12 and 16 px
+
+For most of the layout. Cards have 12 px inside, or 16 px on the sides when they start with an icon. The screen edges are 16 px.
+
+### Large: 20 px and more
+
+Rarely needed on a phone.
+
+## Why it is like this
+
+<Unstyled>
+  <Decision
+    title="Numbers instead of T-shirt sizes"
+    date="Dec 26, 2026"
+    text="Names such as S, M and L are easy to start with, but hard to expand: 4XL and 5XL get out of hand. With numbers, a new size always fits between two others, and the name says how big it is."
+  />
+  <Decision
+    title="The last card never touches the line"
+    date="Dec 31, 2026"
+    text="When a list scrolls to its end, the space below the last card is the same as the space between the cards on that page."
+  />
+</Unstyled>

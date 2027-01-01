@@ -1,0 +1,37 @@
+import { Meta, Unstyled } from '@storybook/addon-docs/blocks';
+import { Decision, IconTable } from './blocks';
+
+<Meta title="Foundations/Icons" />
+
+# Icons
+
+Icons come in two sizes. Each one below is shown in medium and in small.
+
+- **Medium, 24 px**: in the top bar, the tabs and the notes. 2 px line.
+- **Small, 18 px**: on cards and in fields. 1.75 px line.
+
+<Unstyled>
+  <IconTable />
+</Unstyled>
+
+An icon never stands alone without a name. It is beside a text, or the button it is on has a name that screen readers say out loud.
+
+## Why it is like this
+
+<Unstyled>
+  <Decision
+    title="Adjusted by eye"
+    date="Dec 28, 2026"
+    text="An icon doesn't have to fill its box. The empty space around the drawing decides how big it looks, and no single rule works for every icon. So some were adjusted by eye, such as the filter, the small chevrons and the small search icon."
+  />
+  <Decision
+    title="Slightly thicker lines in small"
+    date="Dec 28, 2026"
+    text="Scaled down, the small icons had a 1.5 px line and looked weak beside the headings. They now have 1.75 px. Search and close stay at 1.5, to match the lighter text in the search field."
+  />
+  <Decision
+    title="One colour, not two tones"
+    date="Dec 27, 2026"
+    text="Icons with two tones were tried on Home and Notifications. They didn't make enough of a difference to be worth the extra complexity."
+  />
+</Unstyled>
