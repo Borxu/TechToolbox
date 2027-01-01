@@ -1,0 +1,53 @@
+@import '@fontsource-variable/inter/wght.css';
+@import 'tailwindcss';
+@import './tokens.css';
+
+@layer base {
+  body {
+    font-family: var(--font-base);
+    color: var(--color-text);
+    background: var(--color-background);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  button:disabled {
+    cursor: default;
+  }
+
+  /* The dark outline, only for people using a keyboard */
+  :focus-visible {
+    outline: 2px solid var(--color-border-focus);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    ::before,
+    ::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* Pop-ups slide up, with the same timing as in the prototype */
+@keyframes slide-up {
+  from {
+    transform: translateY(100%);
+  }
+}
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+.pop-up[open] {
+  animation: slide-up 200ms ease-out;
+}
+.pop-up[open]::backdrop {
+  animation: fade-in 200ms ease-out;
+}
