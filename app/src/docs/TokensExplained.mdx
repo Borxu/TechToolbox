@@ -1,0 +1,40 @@
+import { Meta, Unstyled } from '@storybook/addon-docs/blocks';
+import { Button } from '../components/Button';
+import { Layers } from './blocks';
+
+<Meta title="Foundations/Tokens explained" />
+
+# Tokens explained
+
+A design token is a name for a design decision. Instead of writing 16 px or #E31837 in many places, design and code both use a name, and the value is kept in one place.
+
+## From a value to a screen
+
+A value gets a name in the palette. A token says where that value goes. Components only use the token.
+
+<Unstyled>
+  <Layers
+    steps={[
+      { title: 'Value', value: '#E31837', note: 'York red' },
+      { title: 'Palette', value: 'brand-500', note: "The school's colour" },
+      { title: 'Token', value: 'color-background-brand', note: 'The background of anything in the brand colour' },
+    ]}
+  >
+    <Button>Confirm pickup</Button>
+  </Layers>
+</Unstyled>
+
+## Why it helps
+
+- **One change, everywhere.** If York changes its red, one value changes. The top bar, buttons, links and counts all follow.
+- **The name explains the job.** `color-text-subtle` says more than `#545454`.
+- **Design and code speak the same language.** The names in Figma and in the code are the same.
+- **Nothing outside the system.** In the code, every size and colour that isn't a token is switched off, so it can't be used by accident.
+
+## How the numbers work
+
+Spacing, corners, text sizes and line heights share one rule: the number is a percentage of 8 px. So 100 is 8 px, 200 is 16 px and 300 is 24 px, whether it is a space or a line height.
+
+A new size can always fit between two others. With names such as small, medium and large, the list would get out of hand.
+
+The palette is different. Its numbers only go from light to dark.

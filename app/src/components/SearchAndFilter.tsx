@@ -4,6 +4,7 @@ interface SearchAndFilterProps {
   search: string;
   onSearch(text: string): void;
   onFilter(): void;
+  /** The button turns to the brand colour while a filter is on. */
   filtersOn: boolean;
   /** A thin line under the area, only while the list is scrolled. */
   scrolled?: boolean;

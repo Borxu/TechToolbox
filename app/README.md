@@ -11,6 +11,8 @@ npm install
 npm run dev
 ```
 
+`npm run storybook` opens the component library: every component, with its options and the reasons behind it.
+
 `npm test` runs the tests of the rules, and `npm run build` makes the version for the website.
 
 ## Where things are
@@ -18,7 +20,8 @@ npm run dev
 | Folder | What is in it |
 | --- | --- |
 | `src/styles` | The design tokens and text styles, with the same names as in Figma |
-| `src/components` | The components from the design system |
+| `src/components` | The components from the design system. Each one has a `.stories.tsx` file, which is its page in the library |
+| `src/docs` | The Foundations pages of the component library, and the layout they share |
 | `src/domain` | The rules: due dates, extensions, late fees and the order of the list |
 | `src/data` | The dummy data, and everything that can happen to it |
 | `src/pages` | The screens. For now, one page that shows all the components |

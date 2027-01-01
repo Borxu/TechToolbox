@@ -14,6 +14,7 @@ const tabs: { id: Tab; label: string; icon: IconName }[] = [
 interface TabBarProps {
   selected: Tab;
   onSelect(tab: Tab): void;
+  /** The number of items in each tab. A count of 0 doesn't show. */
   counts?: Partial<Record<Tab, number>>;
 }
 

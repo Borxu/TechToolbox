@@ -1,0 +1,145 @@
+import { Meta, Unstyled } from '@storybook/addon-docs/blocks';
+import { Decision, TypeTable } from './blocks';
+
+<Meta title="Foundations/Typography" />
+
+# Typography
+
+One typeface, Inter, in five sizes and twelve text styles.
+
+## Text styles
+
+Use a text style, not a size. The first part of the name is its job: a heading names something, body text explains it, and a label sits on a part of the interface, such as a button or a tab.
+
+### Headings
+
+<Unstyled>
+  <TypeTable
+    styles={[
+      {
+        name: 'Heading/Large',
+        className: 'type-heading-large',
+        size: '24 / 32 px',
+        sample: 'Cancel this request?',
+        use: 'Item name on its details page, pop-up titles and empty screens',
+      },
+      {
+        name: 'Heading/Medium',
+        className: 'type-heading-medium',
+        size: '18 / 24 px',
+        sample: 'Item details',
+        use: 'Screen title in the top bar',
+      },
+      {
+        name: 'Heading/Small',
+        className: 'type-heading-small',
+        size: '16 / 24 px',
+        sample: 'Wireless GO II RODE Mic',
+        use: 'Item names in a list, headings inside a screen, and titles of fields',
+      },
+    ]}
+  />
+</Unstyled>
+
+### Body
+
+<Unstyled>
+  <TypeTable
+    styles={[
+      {
+        name: 'Body/Medium',
+        className: 'type-body-medium',
+        size: '16 / 22 px',
+        sample: 'Cinema camera for video projects',
+        use: 'Descriptions, rules, checkbox labels, and the text in fields',
+      },
+      {
+        name: 'Body/Medium strong',
+        className: 'type-body-medium-strong',
+        size: '16 / 22 px',
+        sample: 'Dec 21, 2026, 2:30 pm',
+        use: 'Names of details, and dates inside a paragraph',
+      },
+      {
+        name: 'Body/Small',
+        className: 'type-body-small',
+        size: '14 / 20 px',
+        sample: 'Kit · 4 parts',
+        use: 'Categories and other secondary text',
+      },
+      {
+        name: 'Body/Small strong',
+        className: 'type-body-small-strong',
+        size: '14 / 20 px',
+        sample: 'See my loan',
+        use: 'Links, and dates inside small text',
+      },
+    ]}
+  />
+</Unstyled>
+
+### Labels
+
+<Unstyled>
+  <TypeTable
+    styles={[
+      {
+        name: 'Label/Large',
+        className: 'type-label-large',
+        size: '16 / 24 px',
+        sample: 'Confirm new due date',
+        use: 'Buttons',
+      },
+      {
+        name: 'Label/Medium',
+        className: 'type-label-medium',
+        size: '14 / 20 px',
+        sample: '3h',
+        use: 'The time on a notification',
+      },
+      {
+        name: 'Label/Medium strong',
+        className: 'type-label-medium-strong',
+        size: '14 / 20 px',
+        sample: 'Requested',
+        use: 'Tab labels',
+      },
+      {
+        name: 'Label/Small',
+        className: 'type-label-small',
+        size: '12 / 16 px',
+        sample: 'Available',
+        use: 'Status badges',
+      },
+      {
+        name: 'Label/Small strong',
+        className: 'type-label-small-strong',
+        size: '12 / 16 px',
+        sample: '12',
+        use: 'The numbers on the bell and the tabs',
+      },
+    ]}
+  />
+</Unstyled>
+
+Sizes are in rem, so the text grows when people choose a larger size on their device.
+
+## Why it is like this
+
+<Unstyled>
+  <Decision
+    title="A weight between Medium and Semi Bold"
+    date="Dec 27 and 28, 2026"
+    text="Tab labels and card headings looked too heavy in Semi Bold beside the thin icons, and too light in Medium. They use 550, a weight in between."
+  />
+  <Decision
+    title="22 px lines for 16 px text"
+    date="Dec 27, 2026"
+    text="The usual 24 px looked too loose in short paragraphs on a phone. The line height is one value in the code, so it can change everywhere at once after a check on a real phone."
+  />
+  <Decision
+    title="Tighter letters in headings"
+    date="Dec 26, 2026"
+    text="Large text looks looser than small text with the same spacing. So the letters move closer together: 2% in the large headings, and 1% in the medium and small ones. This comes from CloudOps, an earlier type system by the same designer."
+  />
+</Unstyled>

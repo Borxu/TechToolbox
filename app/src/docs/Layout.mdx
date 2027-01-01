@@ -1,0 +1,36 @@
+import { Meta, Unstyled } from '@storybook/addon-docs/blocks';
+import { Decision, GridExample } from './blocks';
+
+<Meta title="Foundations/Layout" />
+
+# Layout
+
+The app is designed for a phone, 390 px wide. It stretches to fit narrower and wider phones.
+
+<Unstyled>
+  <GridExample />
+</Unstyled>
+
+## The grid
+
+- **Four columns**, with 12 px between them and 16 px at the edges of the screen.
+- **Columns stretch.** They are 73 px wide on a 360 px phone and 90.5 px on a 430 px one. The edges and the spaces stay the same.
+- **Each tab sits in its own column**, and the text in the item cards lines up with the second column.
+- Inside a card, the spacing tokens take over.
+
+## Heights that never change
+
+- The top bar is 56 px.
+- The tab bar is 80 px, and so is the button area with one button. The phone's own safe area is added below.
+
+## Lining up
+
+Cards, lines and buttons sit 16 px from the sides of the screen. Text without a card moves 12 px further in, so it lines up with the text inside the cards.
+
+<Unstyled>
+  <Decision
+    title="Four columns instead of two"
+    date="Dec 26, 2026"
+    text="Atlassian's system, the starting point, has two columns on a phone. Four match the four tabs, so the icons, the red line and the text in the cards all follow the same grid."
+  />
+</Unstyled>

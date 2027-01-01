@@ -20,6 +20,7 @@ interface DropDownProps<Option extends string> {
   options: readonly Option[];
   value?: Option;
   onChange(value: Option): void;
+  /** Adds a red asterisk after the label. */
   required?: boolean;
 }
 
@@ -120,6 +121,7 @@ interface TextAreaProps {
   placeholder: string;
   value: string;
   onChange(value: string): void;
+  /** Adds a red asterisk after the label. */
   required?: boolean;
 }
 

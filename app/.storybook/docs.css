@@ -1,0 +1,55 @@
+/* The documentation pages. Same tokens as the app, with more room, because people read them on a computer. */
+.sbdocs.sbdocs-wrapper {
+  padding: 4rem 2.5rem;
+}
+.sbdocs.sbdocs-content {
+  max-width: 60rem;
+
+  /* The examples and our own blocks keep the styles of the app */
+  h1:not(.sb-unstyled *) {
+    margin: 0 0 0.75rem;
+    font-size: 2.5rem;
+    line-height: 3rem;
+    font-weight: 600;
+    letter-spacing: -0.05rem;
+  }
+  h2:not(.sb-unstyled *),
+  h2:not(.sb-unstyled *):first-of-type {
+    margin: 4rem 0 0.75rem;
+    border: 0;
+    padding: 0;
+    font-size: 1.5rem;
+    line-height: 2rem;
+    font-weight: 600;
+    letter-spacing: -0.03rem;
+  }
+  h3:not(.sb-unstyled *) {
+    margin: 2rem 0 0.5rem;
+    font-size: 1.125rem;
+    line-height: 1.5rem;
+    font-weight: 600;
+    letter-spacing: -0.01125rem;
+  }
+  p:not(.sb-unstyled *),
+  li:not(.sb-unstyled *) {
+    max-width: 44rem;
+    color: var(--color-text-subtle);
+    font-size: 1rem;
+    line-height: 1.5rem;
+  }
+  ol:not(.sb-unstyled *) {
+    list-style: decimal;
+  }
+  strong:not(.sb-unstyled *) {
+    color: var(--color-text);
+    font-weight: 550;
+  }
+}
+.sbdocs.sbdocs-preview {
+  border: 1px solid var(--color-border-default);
+  border-radius: 0.75rem;
+  box-shadow: none;
+}
+.sbdocs.sbdocs-preview-actions {
+  margin-top: -1rem;
+}

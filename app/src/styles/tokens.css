@@ -4,7 +4,7 @@
  * Tailwind's own scales are switched off below, so only these values can be used.
  * 100 in the spacing scale is the base, 8 px. 1rem is 16 px.
  */
-@theme {
+@theme static {
   --color-*: initial;
   --spacing-*: initial;
   --spacing: initial;
@@ -52,8 +52,8 @@
   /* Buttons: 6% darker when hovered and 12% when pressed. White ones get the same amounts of the brand colour. */
   --color-background-brand-hover: color-mix(in srgb, black 6%, var(--brand-500));
   --color-background-brand-pressed: color-mix(in srgb, black 12%, var(--brand-500));
-  --color-background-hover: color-mix(in srgb, var(--brand-500) 6%, var(--neutral-0));
-  --color-background-pressed: color-mix(in srgb, var(--brand-500) 12%, var(--neutral-0));
+  --color-background-secondary-hover: color-mix(in srgb, var(--brand-500) 6%, var(--neutral-0));
+  --color-background-secondary-pressed: color-mix(in srgb, var(--brand-500) 12%, var(--neutral-0));
   --color-background-success: var(--green-600);
   --color-background-overlay: var(--black-alpha-40);
   --color-background-note-success: var(--green-100);

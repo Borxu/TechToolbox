@@ -9,6 +9,7 @@ const noteLooks = {
 } as const;
 
 interface NoteProps {
+  /** What kind of message it is. The colour and the icon follow. */
   tone: keyof typeof noteLooks;
   title: string;
   children: ReactNode;
@@ -122,10 +123,14 @@ export function ListAction({ label, disabled, onSelect }: { label: string; disab
 interface NotificationCardProps {
   icon: IconName;
   title: string;
+  /** Now, 3h or 1d, and the date after a week. */
   time: string;
   message: string;
+  /** The part of the message that stands out, such as a date. */
   strong?: string;
+  /** Shows the red dot. */
   isNew: boolean;
+  /** Only while the borrower can still do something through it. */
   link?: { label: string; onSelect(): void };
 }
 

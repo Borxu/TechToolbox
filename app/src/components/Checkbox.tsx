@@ -4,6 +4,7 @@ interface CheckboxProps {
   label: ReactNode;
   checked: boolean;
   onChange(checked: boolean): void;
+  /** Until people scroll to the end of the rules, for example. */
   disabled?: boolean;
 }
 

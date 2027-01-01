@@ -3,10 +3,12 @@ import { Icon } from './Icon';
 
 interface TopBarProps {
   title: string;
+  /** Shows the back button. */
   onBack?(): void;
   /** Without these two, the bar has no icons, as on Landing and the rules. */
   onNotifications?(): void;
   onProfile?(): void;
+  /** The number on the bell. */
   unread?: number;
 }
 
@@ -14,7 +16,12 @@ export function TopBar({ title, onBack, onNotifications, onProfile, unread = 0 }
   return (
     <header className="flex h-[56px] shrink-0 items-center gap-50 bg-background-brand px-250 text-text-inverse">
       {onBack && (
-        <button type="button" aria-label="Back" onClick={onBack} className="-m-150 p-150 outline-offset-[-8px] focus-visible:outline-text-inverse">
+        <button
+          type="button"
+          aria-label="Back"
+          onClick={onBack}
+          className="-m-150 p-150 outline-offset-[-8px] focus-visible:outline-text-inverse"
+        >
           <Icon name="back" />
         </button>
       )}
@@ -37,7 +44,12 @@ export function TopBar({ title, onBack, onNotifications, onProfile, unread = 0 }
             </button>
           )}
           {onProfile && (
-            <button type="button" aria-label="Profile" onClick={onProfile} className="focus-visible:outline-text-inverse">
+            <button
+              type="button"
+              aria-label="Profile"
+              onClick={onProfile}
+              className="focus-visible:outline-text-inverse"
+            >
               <Icon name="person" />
             </button>
           )}
