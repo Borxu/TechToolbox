@@ -3,16 +3,17 @@ import { Icon } from './Icon';
 import type { IconName } from './icons';
 
 interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
-  /** One primary button on a screen at most. Anything destructive is secondary, never red. */
+  /** Primary for the main action, one on a screen at most. Secondary for everything else, cancelling included. */
   variant?: 'primary' | 'secondary';
+  /** An icon before the label. */
   icon?: IconName;
 }
 
 const looks = {
   primary:
-    'bg-background-brand text-text-inverse enabled:hover:bg-background-brand-hover enabled:active:bg-background-brand-pressed',
+    'bg-background-brand text-text-inverse enabled:hover:bg-background-brand-hover enabled:hover:active:bg-background-brand-pressed',
   secondary:
-    'border border-border-default bg-background text-text enabled:hover:bg-background-hover enabled:active:bg-background-pressed',
+    'border border-border-default bg-background text-text enabled:hover:bg-background-secondary-hover enabled:hover:active:bg-background-secondary-pressed',
 };
 
 export function Button({ variant = 'primary', icon, className = '', children, ...rest }: ButtonProps) {

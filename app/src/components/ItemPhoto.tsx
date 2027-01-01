@@ -25,7 +25,9 @@ export function ItemImage({ photo, className = '' }: { photo?: Photo; className?
 
 interface ItemPhotoProps {
   photo?: Photo;
+  /** Large on Item details, and medium on Ready and Active loan details. */
   size?: 'large' | 'medium';
+  /** The status, and the queue under it when someone is waiting. */
   badges?: ReactNode;
 }
 

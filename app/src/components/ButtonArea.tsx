@@ -12,7 +12,9 @@ export function ButtonArea({ children }: { children: ReactNode }) {
 interface WithReasonProps {
   /** The disabled button. */
   children: ReactNode;
+  /** One sentence under the button. */
   reason: string;
+  /** Opens Rules and penalties. */
   onRules(): void;
 }
 

@@ -5,7 +5,9 @@ import { ItemImage, type Photo } from './ItemPhoto';
 
 interface ItemCardProps {
   name: string;
+  /** The category, or the number of parts in a kit. */
   detail: string;
+  /** The status of the item. */
   badge: Badge;
   photo?: Photo;
   /** Only on Requested, Ready and Active. Home shows no dates, to keep it compact. */

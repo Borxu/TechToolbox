@@ -35,7 +35,7 @@ export function PopUp({ title, onClose, confirmed, children }: PopUpProps) {
       className="pop-up m-0 mx-auto mt-auto max-h-[calc(100%-56px)] w-full max-w-[var(--phone-width,100%)] overflow-y-auto rounded-t-300 bg-background text-text backdrop:bg-background-overlay"
     >
       <div className="flex flex-col items-center gap-200 px-200 pt-150 pb-[calc(1rem+env(safe-area-inset-bottom))]">
-        <button type="button" aria-label="Close" onClick={onClose} className="-m-150 p-150">
+        <button type="button" aria-label="Close" onClick={onClose} className="-m-150 p-150 outline-offset-[-6px]">
           <span className="block h-[5px] w-[36px] rounded-full bg-border-default" />
         </button>
         {confirmed && (
