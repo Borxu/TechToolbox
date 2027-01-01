@@ -36,6 +36,10 @@ describe('Loan length', () => {
   it('is 72 hours, to the minute', () => {
     expect(dueDate(at('2026-12-18T14:30'))).toEqual(at('2026-12-21T14:30'));
   });
+  it('moves past a holiday on a Monday', () => {
+    // 72 hours from Friday, May 21, is Victoria Day
+    expect(dueDate(at('2027-05-21T10:00'))).toEqual(at('2027-05-25T10:00'));
+  });
   it('moves to the same time on the next open day when the cage is closed', () => {
     // 72 hours from Dec 22 is Christmas Day, in the winter break
     expect(dueDate(at('2026-12-22T10:00'))).toEqual(at('2027-01-04T10:00'));
@@ -56,6 +60,10 @@ describe('Late returns', () => {
   it("doesn't count days when the cage is closed", () => {
     // Due on a Friday and back on Monday: Friday and Monday count, the weekend doesn't
     expect(lateFee(at('2027-01-22T10:00'), at('2027-01-25T11:00'))).toBe(10);
+  });
+  it("doesn't count statutory holidays", () => {
+    // Due on the Thursday before Good Friday and back on Monday: Thursday and Monday count
+    expect(lateFee(at('2027-03-25T10:00'), at('2027-03-29T11:00'))).toBe(10);
   });
   it('stops at $50', () => {
     expect(lateFee(due, at('2027-03-31T10:00'))).toBe(50);
